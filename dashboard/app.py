@@ -15,7 +15,7 @@ import plotly.express as px
 
 st.set_page_config(
     page_title="Financial Fraud Risk Analytics",
-    page_icon="💳",
+    page_icon="",
     layout="wide"
 )
 
@@ -93,7 +93,7 @@ df = load_data()
 # ============================================================
 
 st.title(
-    "💳 Intelligent Financial Fraud Detection & Risk Analytics Platform"
+    " Intelligent Financial Fraud Detection & Risk Analytics Platform"
 )
 
 st.markdown(
@@ -212,13 +212,13 @@ if page == "Risk Analyzer":
     if prediction == 1:
 
         st.error(
-            "🚨 Transaction flagged as potentially fraudulent."
+            " Transaction flagged as potentially fraudulent."
         )
 
     else:
 
         st.success(
-            "✅ Transaction classified as genuine."
+            " Transaction classified as genuine."
         )
 
     st.subheader(
@@ -237,7 +237,7 @@ if page == "Risk Analyzer":
     )
 
     st.subheader(
-        "🧠 Explainable AI"
+        " Explainable AI"
     )
 
     explainer = shap.TreeExplainer(
@@ -279,7 +279,7 @@ if page == "Risk Analyzer":
 elif page == "Fraud Analytics":
 
     st.header(
-        "📊 Fraud Analytics Dashboard"
+        " Fraud Analytics Dashboard"
     )
 
     total_transactions = len(df)
@@ -418,7 +418,7 @@ elif page == "Fraud Analytics":
 elif page == "Model Performance":
 
     st.header(
-        "🤖 Machine Learning Model Performance"
+        " Machine Learning Model Performance"
     )
 
     results = pd.read_csv(
@@ -494,7 +494,7 @@ elif page == "Model Performance":
 elif page == "About Project":
 
     st.header(
-        "📘 About the Project"
+        "About the Project"
     )
 
     st.markdown(
