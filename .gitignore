@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.env
+.vscode/
+data/creditcard.csv
+
+models/*.pkl
+models/X_test.csv
+models/y_test.csv
+
+.DS_Store
+Thumbs.db
